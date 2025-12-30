@@ -1,6 +1,6 @@
 package com.praktikum.rest.tests;
 
-import com.pratikum.rest.config.TestConfig;
+import com.praktikum.rest.config.TestConfig;
 import io.restassured.RestAssured;
 import io.restassured.filter.log.RequestLoggingFilter;
 import io.restassured.filter.log.ResponseLoggingFilter;
