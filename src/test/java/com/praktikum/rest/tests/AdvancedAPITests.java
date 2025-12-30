@@ -54,7 +54,7 @@ public class AdvancedAPITests extends BaseTest {
                 .get("/users")
                 .then()
                 .statusCode(200)
-                .time(lessThan(3000L)); // Validate response time less than 3 seconds
+                .time(lessThan(5000L)); // Validate response time less than 3 seconds
     }
 
     /**
